@@ -1,0 +1,166 @@
+.logo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 120px;
+    height: auto;
+}
+.titre{
+    font-family: "Makebond";
+    text-align: center;
+    color: rgb(59, 124, 243);
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+.formulaire{
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 350px;
+    position: fixed;
+    top: 40%;
+    right: 10%;
+    transform: translate(10%, -40%);
+}
+.formulaire input{
+    margin:  5px 0 20px 0;
+    padding:  15px 10px;
+    outline: none;
+    width: 350px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    border: solid 1px rgb(59, 124, 243);
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.libelles{
+    margin-left: 10px;
+    font-family: "Bungee", sans-serif;
+    cursor: pointer;
+    transition: all .5s;
+}
+.libelles:hover{
+    color: rgb(59, 124, 243);
+}
+.bouttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+.soumission{
+    width: 170px;
+    color: rgb(59, 124, 243);
+    border: solid 1px rgb(59, 124, 243);
+    background: transparent;
+    border-radius: 20px;
+    font-family: "Bungee", sans-serif;
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all .4s;
+}
+.soumission:hover{
+    background-color: rgb(59, 124, 243);
+    color: #fff;
+}
+.connexion{
+    width: 170px;
+    color: #fff;
+    border: solid 1px #fff;
+    background: rgb(59, 124, 243);
+    border-radius: 20px;
+    font-family: "Bungee", sans-serif;
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all .4s;
+}
+.connexion:hover{
+    background-color: #fff;
+    color: rgb(59, 124, 243);
+    border: solid 1px rgb(59, 124, 243);
+}
+.side{
+    height: 100vh;
+    width: 60vw;
+    background-color: rgb(59, 124, 243);
+    transform: skew(15deg);
+    position: fixed;
+    top: 0;
+    left: -10%;
+    z-index: -999;
+}
+.task{
+    width: 400px;
+    position: absolute;
+    top: 25%;
+    left: 12%;
+}
+.sideText{
+    font-family: "Bungee", sans-serif;
+    position: absolute;
+    top: 58%;
+    left: 6%;
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+}
+@media screen and (max-width:1300px){
+    .task, .side, .sideText{
+        display: none;
+    }
+    .formulaire{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+.password-container {
+    position: relative;
+    width: 350px;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 40%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: rgb(59, 124, 243);
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.password-toggle:hover {
+    color: #000;
+}
+/* Style de base pour les pop-ups */
+.popUp, .popUpSuccess, .popUpError {
+    text-align: center;
+    color: #737373;
+    padding: 10px 30px;
+    border: none;    
+    z-index: 1000;
+    text-align: center;
+    font-family: system-ui;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+/* Style pour la pop-up de succès */
+.popUpSuccess {
+    color: rgb(1, 164, 1);
+}
+
+/* Style pour la pop-up d'erreur */
+.popUpError {
+    color: red;
+}

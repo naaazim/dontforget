@@ -1,0 +1,80 @@
+.liste{
+    display: flex;
+    gap: 50px;
+}
+.liste>li{
+    position: relative;
+    font-size: 22px;
+    color: #737373;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+.liste > li::after,
+.liste li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 110%;
+    width: 0;
+    height: 2px;
+    background-color: rgb(59, 124, 243);
+    transition: width .5s ease;
+}
+.liste > li:hover::after,
+.liste li a:hover::after {
+    width: 100%;
+}
+.liste li a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+    color: #737373;
+}
+.aPropos{
+    line-height: 1.35; 
+    font-size: 15px;
+    width: 500px;
+    background-color: #fff;
+    border-radius: 20px;
+    border: .5px solid #737373;
+    position: absolute;
+    top: 70%;
+    z-index: 10;
+    left: -200%;
+    padding: 25px 35px;
+    box-shadow: 1px 1px 10px #aaa;
+}
+.aPropos ul{
+    list-style: disc;
+}
+.aPropos ul li::marker{
+    color: rgb(59, 124, 243);
+}
+.fonctionnement{
+    font-size: 15px;
+    line-height: 1.35;
+    width: 500px;
+    background-color: #fff;
+    border-radius: 20px;
+    border: .5px solid #565555;
+    position: absolute;
+    top: 70%;
+    z-index: 10;
+    left: -90%;
+    padding: 25px 5px 25px 25px;
+    box-shadow: 1px 1px 10px #aaa;
+}
+.fonctionnement ul{
+    list-style: disc;
+}
+.fonctionnement ul li::marker{
+    color: rgb(59, 124, 243);
+}
+@media screen and (max-width: 1263px){
+    .liste{
+        display: none;
+    }
+}

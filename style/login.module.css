@@ -1,0 +1,157 @@
+.logo{
+    width: 120px;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.titre{
+    font-family: "Makebond";
+    text-align: center;
+    color: rgb(59, 124, 243);
+    font-size: 50px;
+}
+.formulaire{
+    display: flex;
+    position: fixed;
+    top: 40%;
+    left: 15%;
+    transform: translate(-15%, -40%);
+    flex-direction: column;
+    width: 350px;
+}
+.formulaire input{
+    border: solid 1px rgb(59, 124, 243);
+    width: 350px;
+    font-size: 15px;
+    padding: 15px 10px;
+    outline: none;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    font-family: System-ui;
+    box-sizing: border-box;
+}
+.formulaire label{
+    margin-bottom: 5px;
+    font-family: "Bungee", sans-serif;
+    margin-left: 5px;
+    cursor: pointer;
+}
+.formulaire label:hover{
+    color: rgb(59, 124, 243);
+}
+
+.boutons{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding-top: 10px;
+    margin: 15px 0 25px 0;
+}
+.boutons button{
+    width: 170px;
+    border: solid 1px rgb(59, 124, 243);
+    background: transparent;
+    border-radius: 20px;
+    font-family: "Bungee", sans-serif;
+    padding: 15px 0;
+    cursor: pointer;
+    transition: all .4s;
+
+}
+.boutons button[type="button"]{
+    background-color: #fff;
+    color: rgb(59, 124, 243);
+}
+.boutons button[type="button"]:hover{
+    color: #fff;
+    background-color: rgb(59, 124, 243);
+}
+.boutons button[type="submit"]{
+    color: #fff;
+    background-color: rgb(59, 124, 243);
+}
+.boutons button[type="submit"]:hover{
+    background-color: #fff;
+    color: rgb(59, 124, 243);
+}
+.mdpOublie{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.mdpOublie label{
+    margin-bottom: 0;
+    font-family: System-ui;
+    font-weight: bold;
+}
+.mdpOublie a{
+    text-decoration: none;
+    color: rgb(59, 124, 243);
+    font-weight: bold;
+}
+.mdpOublie a:hover{
+    text-decoration: underline;
+}
+.side{
+    height: 100vh;
+    width: 60vw;
+    background-color: rgb(59, 124, 243);
+    transform: skew(15deg);
+    position: fixed;
+    top: 0;
+    right: -10%;
+}
+.task{
+    width: 300px;
+    position: absolute;
+    top: 25%;
+    right: 15%;
+}
+.sideText{
+    font-family: "Bungee", sans-serif;
+    position: absolute;
+    top: 58%;
+    right: 6%;
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+}
+@media screen and (max-width:1530px){
+    .task, .side, .sideText{
+        display: none;
+    }
+    .formulaire{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* === Styles pour le champ mot de passe avec œil === */
+.password-container {
+    position: relative;
+    width: 350px;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 40%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: rgb(59, 124, 243);
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.password-toggle:hover {
+    color: #000;
+}

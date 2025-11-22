@@ -1,0 +1,245 @@
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 30px;
+}
+.logo{
+    width: 120px;
+}
+.profil{
+    font-family: "Bungee", sans-serif;
+    background-color: rgb(59, 124, 243);
+    color: #fff;
+    border-radius: 50px;
+    font-size: 20px;
+    width: fit-content;
+    padding: 20px;
+    cursor: pointer;
+}
+.titre{
+    font-family: "Bungee", sans-serif;
+}
+.popUp{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    padding: 10px 0;
+    border: solid 1px #aaa;
+    border-radius: 10px;
+    position: fixed;
+    background-color: #fff;
+    right: 30px;
+    top: 120px;
+}
+.popUpButton{
+    background: transparent;
+    font-family: "Bungee", sans-serif;
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    transition: all .5s;
+    text-align: left;
+}
+.popUpButton:hover{
+    background-color: rgb(59, 124, 243);
+    color: #fff;
+}
+.ajouterUneTache{
+    display: flex;
+    align-items: center;
+    padding-top: 15px;
+    width: 95%;
+    margin: auto;
+}
+.ajouterUneTache button{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgb(59, 124, 243);
+    border-radius: 7px;
+    border: solid 1px rgb(59, 124, 243);
+    color: #fff;
+    font-size: 17px;
+    padding: 10px;
+    transition: all .5s;
+    cursor: pointer;
+}
+.ajouterUneTache button:hover{
+    color: rgb(59, 124, 243);
+    background: transparent;
+}
+.formulaireTache{
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    position: fixed;
+    background-color: #fff;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: solid 1px #aaa;
+    padding: 60px 50px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px #aaa;
+}
+.popUpBouton{
+    display: flex;
+    justify-content: end;
+    padding-top: 20px;
+}
+.formulaireTache label{
+    font-family: "Bungee", sans-serif;
+    cursor: pointer;
+}
+.formulaireTache label:hover{
+    color: rgb(59, 124, 243);
+}
+.formulaireTache textarea{
+    resize: none;
+    border: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: System-ui;
+    text-align: center;
+    outline: none;
+    margin-bottom: 50px;
+}
+.formulaireTache input{
+    border: none;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #777575;
+    font-family: System-ui;
+    outline: none;
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px 0;
+}
+.formulaireTache input:valid{
+    color: #000;
+}
+.yes{
+    background: transparent;
+    color: rgb(59, 124, 243);
+    border: solid 1px rgb(59, 124, 243);
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-family: "Bungee", sans-serif;
+    cursor: pointer;
+    transition: all .5s;
+}
+.yes:hover{
+    transform: scale(1.05);
+    background-color: rgb(59, 124, 243);
+    color: #fff;
+}
+.listeDesTaches{
+    font-family: "Bungee", sans-serif;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 95%;
+    margin: auto;
+    padding-bottom: 15px;
+    margin-top: 30px;
+}
+.flex label{
+    font-size: 25px;
+    cursor: pointer;
+    transition: all .5s;
+}
+.flex label:hover{
+    color: rgb(59, 124, 243);
+}
+
+.flex button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all .5s;
+}
+.flex button:hover{
+    transform: scale(1.2);
+}
+.success{
+    border: solid 1px rgb(38, 184, 38);
+    color: rgb(38, 184, 38);
+}
+.error{
+    border: solid .5px #757575;
+    border-radius: 20px;
+    padding: 10px 50px;
+    background-color:#fff;
+    text-align: center;
+    color: red;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 0, 0);
+}
+@media screen and (max-width:700px) {
+    .titre{
+        font-size: 20px;
+    }
+}
+@media screen and (max-width:475px) {
+    .titre{
+        display: none;
+    }
+    .formulaireTache{
+        width: 300px;
+    }
+}
+/* Overlay sombre derrière le calendrier */
+.popUpOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popUpCalendrier {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 1000px;
+  width: 80%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .popUpCalendrier {
+    width: 65%;
+    height: 90vh;
+    padding: 15px;
+    border-radius: 12px;
+  }
+}
